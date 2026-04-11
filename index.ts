@@ -8,5 +8,5 @@ app.get("", (req, res) => {
   res.send("hello");
 });
 app.listen(app.get("port"), () => {
-  console.log(`server is running on port ${app.get("port")}`);
+  console.log(`server is running on port https://localhost:${app.get("port")}`);
 });
